@@ -13,3 +13,9 @@ _ Upload le fichier sur GitHub
 Notre script vérifie la robustesse d'un mot de passe
 en fonction de la longueur, la présence de chiffres, et de caractères spé.
 
+
+## Mode d'emploi
+_ Lancer le Scritpt
+- Entrer un Mot de passe
+- Le script indique s'il est valide ou non
+- Si non valide, proposer de générer un mot de passe sécurisé
