@@ -1,0 +1,17 @@
+## Exemple d'utilisation
+$ ./mdp_test.sh
+Entre un mot de passe :
+(mot de passe faible)
+
+## si mot de passe faible
+
+Mot de passe faible
+problèmes :
+- il faut au moins 10 caractères
+- il faut au moins un chiffre
+- il faut au moins un caractère spécial
+
+Veux-tu génerer un mot de passe fort ? (oui/non)
+
+### réponse: oui
+Mot de passe généré : QG2*BV5VM2#Dvgy
